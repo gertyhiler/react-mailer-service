@@ -1,0 +1,6 @@
+{
+  "watch": ["src/server/**/*", "server.js", "src/mail/**/*"],
+  "ext": "ts,tsx,js,json",
+  "ignore": ["node_modules", ".git", "dist"],
+  "exec": "node server.js"
+}

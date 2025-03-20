@@ -1,0 +1,12 @@
+version: "3"
+
+services:
+  email-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5424:5424"
+    environment:
+      - PORT=5424
+    restart: unless-stopped

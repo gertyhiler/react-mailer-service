@@ -1,0 +1,44 @@
+{
+  "name": "react-email-service",
+  "version": "0.1.0",
+  "private": false,
+  "author": "Andrew Korobka",
+  "license": "MIT",
+  "description": "Microservice for generating and sending HTML emails using React Email and Express.",
+  "homepage": "https://github.com/gertyhiler/react-email-service",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gertyhiler/react-email-service.git"
+  },
+  "scripts": {
+    "build": "email build",
+    "dev": "email dev",
+    "export": "email export",
+    "server": "node server.js",
+    "server:dev": "nodemon",
+    "docker:build": "docker build -t email-service .",
+    "docker:run": "docker run -p 5424:5424 email-service",
+    "docker:compose": "docker-compose up -d"
+  },
+  "dependencies": {
+    "@asteasolutions/zod-to-openapi": "^7.3.0",
+    "@react-email/components": "0.0.33",
+    "@types/node": "^22.13.9",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "express": "^4.21.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-email": "3.0.7",
+    "swagger-ui-express": "^5.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/swagger-ui-express": "^4.1.8",
+    "nodemon": "3.1.9"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
