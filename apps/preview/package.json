@@ -1,0 +1,18 @@
+{
+  "name": "@email-kit/preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "email dev --dir emails --port 5425",
+    "build": "email build --dir emails"
+  },
+  "dependencies": {
+    "@email-kit/emails": "workspace:*",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-email": "6.11.0"
+  },
+  "devDependencies": {
+    "@react-email/ui": "6.11.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@email-kit/testing",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "@playwright/test": "1.63.0"
+  },
+  "devDependencies": {
+    "@email-kit/emails": "workspace:*"
+  }
+}

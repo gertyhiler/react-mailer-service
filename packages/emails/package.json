@@ -1,0 +1,48 @@
+{
+  "name": "@email-kit/emails",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Typed React Email templates, catalog and server-independent rendering.",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ui": {
+      "types": "./dist/ui/index.d.ts",
+      "import": "./dist/ui/index.js"
+    },
+    "./templates/verification-code": {
+      "types": "./dist/emails/account/auth/verification-code.d.ts",
+      "import": "./dist/emails/account/auth/verification-code.js"
+    },
+    "./templates/order-confirmation": {
+      "types": "./dist/emails/shop/orders/order-confirmation.d.ts",
+      "import": "./dist/emails/shop/orders/order-confirmation.js"
+    },
+    "./templates/request-update": {
+      "types": "./dist/emails/support/requests/request-update.d.ts",
+      "import": "./dist/emails/support/requests/request-update.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "zod": "4.6.5",
+    "react-email": "6.11.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
