@@ -1,0 +1,19 @@
+{
+  "name": "@email-kit/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsx watch src/main.ts",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@email-kit/emails": "workspace:*",
+    "fastify": "5.12.5",
+    "swagger-ui-dist": "5.31.0",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/swagger-ui-dist": "3.30.6"
+  }
+}
